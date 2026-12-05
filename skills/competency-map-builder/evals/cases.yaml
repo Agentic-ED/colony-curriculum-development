@@ -1,0 +1,11 @@
+# Test cases for automated evals. Each expects the rubric criteria it names to score 2 or more.
+cases:
+  - id: TC-01
+    prompt: "- Build a competency map for a Tier 2 customer support agent. Here's the job description and our troubleshooting SOP: [pasted]. Outcomes: cut escalations 20%, ramp in 6 weeks."
+    rubric: [RB-1, RB-2, RB-3, RB-4]
+  - id: TC-02
+    prompt: "- Make me a competency map for a data analyst role."
+    rubric: [RB-1, RB-2, RB-3, RB-4]
+  - id: TC-03
+    prompt: "- Refresh this v1.2 map for a sales engineer [pasted]. The product added an AI module [docs pasted]. Also pull the latest docs from our Drive and score each of my reps."
+    rubric: [RB-1, RB-2, RB-3, RB-4]
