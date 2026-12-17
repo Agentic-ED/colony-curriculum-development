@@ -17,6 +17,7 @@ Copy this folder into your assistant's skills directory.
 | Gemini | Settings > Skills > upload the zip |
 | GitHub Copilot | `.github/skills/` in your repo |
 | Grok | `~/.grok/skills/` |
+| Other tools that read Agent Skills | Often `.agents/skills/` in your project, or `~/.agents/skills/` |
 
 ## Dependencies
 
