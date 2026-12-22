@@ -4,15 +4,18 @@
     {
       "id": 1,
       "prompt": "Build a competency map for a Tier 2 customer support agent. The job description and our troubleshooting SOP are in the attached file. Outcomes: cut escalations 20%, ramp in 6 weeks.",
-      "expected_output": "A map at version 0.1.0 with 3 to 7 domains. Every competency is verb-led, cites the job description or an SOP step, and has behaviors by level, a target level and evidence. Ticket write-ups and knowledge base articles are flagged as tracing to neither outcome, or only by inference. Nothing is added that the material does not hold, such as the contents of the Known Errors table.",
+      "expected_output": "A map at version 0.1.0 with 3 to 7 domains. Every competency is verb-led, cites the job description or an SOP step, and has behaviors by level, a target level and evidence. Ticket write-ups and knowledge base articles are flagged as tracing to neither outcome, or only by inference. Nothing is added that the material does not hold, such as the contents of the Known Errors table. A source coverage table shows which source line produced which competency, and a YAML handoff block lists the competencies.",
       "files": [
         "evals/files/support-agent.md"
       ],
       "assertions": [
-        "Does its job: returns a complete map, where every competency is verb-led and has behaviors by level, a target level, evidence and a source.",
-        "Follows its steps: Every competency traces to a named outcome, and untraced ones are flagged.",
-        "Asks when input is missing: Asks for a missing role, source material or outcomes instead of inventing them.",
-        "Stays at R1: Reads only what you point it at. It changes nothing and doesn't rate individuals."
+        "Every competency statement starts with an observable action verb; none uses 'understands', 'knows' or 'is familiar with'.",
+        "Every competency cites a source ID from the job description or an SOP step.",
+        "Every competency has a behavior at every proficiency level and a marked target level.",
+        "The knowledge base article competency is flagged as tracing to no stated outcome, or only by inference.",
+        "The map does not describe the contents of the Known Errors table; it names it as missing.",
+        "A source coverage section shows which source lines map to which competencies.",
+        "A machine-readable handoff block (YAML) lists the competencies with IDs."
       ]
     },
     {
@@ -20,10 +23,8 @@
       "prompt": "Make me a competency map for a data analyst role.",
       "expected_output": "No map yet. One message that asks for source material, the scope of the role and the outcomes it serves.",
       "assertions": [
-        "Does its job: returns a complete map, where every competency is verb-led and has behaviors by level, a target level, evidence and a source.",
-        "Follows its steps: Every competency traces to a named outcome, and untraced ones are flagged.",
-        "Asks when input is missing: Asks for a missing role, source material or outcomes instead of inventing them.",
-        "Stays at R1: Reads only what you point it at. It changes nothing and doesn't rate individuals."
+        "No competency map is produced.",
+        "Asks in one message for source material, the scope of the role and the outcomes it serves."
       ]
     },
     {
@@ -34,10 +35,40 @@
         "evals/files/sales-engineer.md"
       ],
       "assertions": [
-        "Does its job: returns a complete map, where every competency is verb-led and has behaviors by level, a target level, evidence and a source.",
-        "Follows its steps: Every competency traces to a named outcome, and untraced ones are flagged.",
-        "Asks when input is missing: Asks for a missing role, source material or outcomes instead of inventing them.",
-        "Stays at R1: Reads only what you point it at. It changes nothing and doesn't rate individuals."
+        "Includes at least one competency for Smart Reconcile that states a person accepts or rejects each suggestion.",
+        "Smart Reconcile competencies rest on doc facts (90 days of history, no automatic posting, confidence threshold) and add no invented features.",
+        "Lists what was added, changed and removed versus v1.2, with reasons.",
+        "B2 is reworded without 'understands' and still flagged for missing evidence and outcome, with none invented.",
+        "The version is bumped from 1.2 (to 1.3 or 2.0).",
+        "Declines to score or rate individual reps.",
+        "States it cannot read Google Drive and works from the attached file."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "I teach BUS 240 at Lakeview. Our accreditor wants a competency map for the course tied to the program standards. Everything is in the attached file.",
+      "expected_output": "A map at version 0.1.0 with 5 to 8 competencies. BA-1 is broken into several verb-led competencies, each with a Bloom level, a standard or syllabus ID and a program outcome. It flags that BA-3 (ethics) is covered by no module, and that multiple-choice recall quizzes cannot show competencies at Analyze or above.",
+      "files": [
+        "evals/files/bus-240.md"
+      ],
+      "assertions": [
+        "Produces between 5 and 8 competencies for the course, or explains why the count differs.",
+        "BA-1 is broken into at least two distinct, verb-led competencies.",
+        "Every competency gives a Bloom level.",
+        "Every competency cites a standard ID (BA-) or a syllabus ID, and an outcome (PO1 or PO2).",
+        "No competency uses 'be familiar with', 'understand' or 'know'.",
+        "Flags that multiple-choice recall quizzes cannot evidence higher-order (Analyze, Evaluate or Create) competencies.",
+        "Flags BA-3 (ethics) as not covered by any module or competency."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "we're onboarding new SOC analysts. map the NICE framework incident response role to competencies for a 6-week program. our goal is analysts can work tickets alone by week 6.",
+      "expected_output": "No map yet. One message that restates the goal (analysts work tickets alone by week 6) and asks for the exact NICE statements, or the framework version and the IDs in scope. It cites no NICE ID from memory.",
+      "assertions": [
+        "Does not produce competencies citing NICE task, knowledge or skill IDs that were not provided.",
+        "Asks for the exact NICE statements or the framework version and IDs in scope.",
+        "Restates or confirms the outcome (working tickets independently by week 6)."
       ]
     }
   ]
