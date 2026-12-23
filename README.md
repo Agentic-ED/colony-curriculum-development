@@ -13,7 +13,7 @@ assistant's skills directory. Each skill's README gives install steps and depend
 
 | Skill | What it does |
 |---|---|
-| _None yet_ | |
+| [Competency Map Builder](skills/competency-map-builder/) | Turn standards, job roles, product docs or an existing syllabus into a versioned competency map: measurable, verb-led competencies, each traced to its source and to an outcome, with proficiency levels and evidence. |
 
 ## Agents
 
