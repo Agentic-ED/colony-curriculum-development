@@ -117,8 +117,10 @@ Copy this folder into your assistant's skills directory.
 
 - Google Drive connector (MCP), optional
 - SharePoint connector (MCP), optional
-- Tested with Anthropic's skill-creator on 19 December 2026: 26 of 26 checks passed on the five test
-  prompts in `evals/evals.json`, one run each. The earlier version passed 21 of 26.
+
+## Tested
+
+Tested on 28 December 2026 with Claude Sonnet: 70 of 78 checks passed with the skill, 28 of 78 without it. 5 prompts, 3 runs each, marked by a separate grader that did not know which answers had the skill. Picked up on 8 of 8 requests it should be, and on 0 of 8 it should not. That last check was a stand-in: an assistant chose among seven skill descriptions, three times. It was not run with the skill installed. One assistant only. The prompts and checks are in `evals/`.
 
 ## License
 
