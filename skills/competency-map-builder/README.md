@@ -89,10 +89,12 @@ Do not paste personal or confidential employee data.
 
 ## What comes next
 
-A map does not put modules in order or say how mastery is scored. In backward design those steps follow:
-place each competency across the modules as introduced, developed or mastered; write a rubric for each
-mastery point; then check the whole for gaps. The Colony is building skills for these steps. Until they
-are here, the YAML block gives any assistant what it needs to carry on.
+A map does not put modules in order or say how mastery is scored. In backward design those steps follow,
+and The Colony has a skill for each. Each one reads the YAML block at the end of your map.
+
+1. **curriculum-alignment-matrix**: places each competency across your modules as introduced, developed or mastered.
+2. **mastery-rubric-builder**: writes a scoring rubric for each mastery point.
+3. **curriculum-alignment-auditor**: checks the map, the matrix and the rubrics for gaps.
 
 ## Video
 
