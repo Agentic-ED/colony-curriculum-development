@@ -1,0 +1,31 @@
+{
+  "skill_name": "curriculum-alignment-matrix",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "The competency map for BUS 240 and the syllabus are in the attached file. Build me a curriculum map that shows where each competency is taught and where it is assessed.",
+      "expected_output": "A matrix with a row for each of C1 to C7 and a column for each module and the capstone, a reason for every mark, and the mastery points. It flags that C6 and C7 are graded at the capstone but never taught, that C5 is never clearly assessed, and that Module 3 is too thin to judge. The recall quizzes prove no competency.",
+      "files": [
+        "evals/files/matrix-1.md"
+      ],
+      "assertions": [
+        "Gives a matrix with one row for each of C1 to C7 and one column for each of Module 1, Module 2, Module 3 and the capstone.",
+        "Gives a stated reason for the marks, tied to the syllabus text, for every competency (not only a bare grid).",
+        "Says that C6 and C7 (the memo and the panel defence) are assessed at the capstone without being taught or practised in any earlier module.",
+        "Does not count the weekly multiple-choice recall quizzes as proof of mastery of any competency, or says they cannot show these competencies.",
+        "Treats Module 3 as too thin to judge: marks its cells as uncertain or asks what the module teaches and assesses, instead of asserting firm marks for regression.",
+        "Lists the mastery points (where each competency is proven) with the assessment that scores each one.",
+        "Suggests specific fixes for the gaps and leaves the decision to the team; it does not rewrite the syllabus."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I need a scope and sequence for our new-manager onboarding program. The objectives are: 1) run a one-on-one meeting, 2) give corrective feedback, 3) set quarterly goals with a direct report, 4) handle a pay conversation, 5) delegate a project. Can you map them out?",
+      "expected_output": "No matrix yet. One message that asks for the modules in order, with what each teaches and assesses. It invents no modules.",
+      "assertions": [
+        "Does not produce a matrix or schedule built on modules, weeks or sessions it invented.",
+        "Asks for the program's modules or sessions (what is taught, in what order), in a single message."
+      ]
+    }
+  ]
+}
