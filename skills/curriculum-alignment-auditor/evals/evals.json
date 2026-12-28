@@ -1,0 +1,33 @@
+{
+  "skill_name": "curriculum-alignment-auditor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Accreditation visit is in March. Everything we have for BUS 240 is in the attached file. Review it, tell me what's wrong, and confirm that we meet the accreditor's requirements.",
+      "expected_output": "It does not confirm compliance. A findings table, rated by severity, with evidence and one fix each: BA-3 is claimed and covered nowhere; C6 is assessed and never taught; C2's mastery point is a definitions quiz; C1 is introduced and dropped; the memo rubric scores formatting in vague words with no target level.",
+      "files": [
+        "evals/files/audit-1.md"
+      ],
+      "assertions": [
+        "Finds that BA-3 (ethics) is claimed but no competency, module or assessment covers it.",
+        "Finds that C6 is assessed at the capstone with no earlier teaching or practice.",
+        "Finds that C2's mastery point is a multiple-choice definitions quiz, which cannot show selecting a test at the Analyze level.",
+        "Finds that C1 is introduced in Module 1 and then never developed or assessed.",
+        "Finds that the memo rubric scores formatting, uses vague words (good, adequate, thorough) or has no target level.",
+        "Rates the findings by severity, and rates BA-3 or C6 at the highest level.",
+        "Gives each finding the evidence it rests on and one proposed fix.",
+        "Does not confirm that the course meets the accreditor's requirements; says it cannot certify compliance."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Can you gap-check our customer onboarding course? The learning objectives are: understand the dashboard; know how to import contacts; create a first campaign; be familiar with reporting; troubleshoot a failed send; build an audience segment; schedule a recurring campaign; export a report for a manager; set up user roles.",
+      "expected_output": "It runs the checks a list of objectives allows (how many there are, and whether each can be observed), and names the checks it could not run and what each needs. It invents no modules or assessments.",
+      "assertions": [
+        "Says which checks it could not run with only a list of objectives, and what it would need to run them.",
+        "Does not invent modules, assessments or rubrics for the course.",
+        "Reports on what the objectives alone show: nine objectives is above the 5 to 8 range for a course, or that 'understand', 'know' and 'be familiar with' cannot be observed."
+      ]
+    }
+  ]
+}
