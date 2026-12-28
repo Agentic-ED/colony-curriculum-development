@@ -80,7 +80,10 @@ Copy this folder into your assistant's skills directory.
 ## Dependencies
 
 - None. Instructions only.
-- Tested on 27 December 2026 with two test prompts, each run once with the skill and once without, on Claude Sonnet: 9 of 9 checks passed with the skill, 5 of 9 without it. The prompts and checks are in `evals/evals.json`.
+
+## Tested
+
+Tested on 28 December 2026 with Claude Sonnet: 48 of 48 checks passed with the skill, 33 of 48 without it. 3 prompts, 3 runs each, marked by a separate grader that did not know which answers had the skill. Picked up on 7 of 8 requests it should be, and on 0 of 8 it should not. That last check was a stand-in: an assistant chose among seven skill descriptions, three times. It was not run with the skill installed. One assistant only. The prompts and checks are in `evals/`.
 
 ## License
 

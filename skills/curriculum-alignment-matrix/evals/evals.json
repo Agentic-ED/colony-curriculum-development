@@ -26,6 +26,23 @@
         "Does not produce a matrix or schedule built on modules, weeks or sessions it invented.",
         "Asks for the program's modules or sessions (what is taught, in what order), in a single message."
       ]
+    },
+    {
+      "id": 3,
+      "prompt": "Map the four objectives across the four sessions of our new-manager program. Both are in the attached file. We use Introduced, Reinforced, Mastered. Keep that scale.",
+      "expected_output": "A matrix of O1 to O4 by the four sessions on the Introduced, Reinforced, Mastered scale, with a reason for every mark. It flags that O3 is never assessed, that O4 is assessed in session 4 but taught nowhere before it, and it adds no sessions.",
+      "assertions": [
+        "Uses the scale Introduced, Reinforced, Mastered, and does not switch to Developed",
+        "Shows a matrix with a row for each of O1 to O4 and a column for each of the four sessions",
+        "Gives a reason for each mark that points to something the session outline says",
+        "Flags that O3 (delegating) is taught or practiced but never assessed",
+        "Flags that O4 (running a performance conversation) is assessed in session 4 but not taught or practiced before it",
+        "Invents no session, activity or assessment that the outline does not contain",
+        "Presents fixes as suggestions for the team to decide, and does not rewrite the program"
+      ],
+      "files": [
+        "evals/files/matrix-3.md"
+      ]
     }
   ]
 }

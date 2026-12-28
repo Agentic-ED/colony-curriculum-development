@@ -1,0 +1,66 @@
+[
+  {
+    "query": "Here are our seven competencies and the course outline. Show me which module teaches each one and where it's assessed.",
+    "should_trigger": true
+  },
+  {
+    "query": "I need a curriculum map for the accreditor. The program outcomes and all six course syllabi are attached.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you build an I-D-M matrix for BUS 240 from this competency map and syllabus?",
+    "should_trigger": true
+  },
+  {
+    "query": "Where does each of these objectives get introduced, practiced and proven across our 5-week bootcamp? Outline attached.",
+    "should_trigger": true
+  },
+  {
+    "query": "We use Introduced, Reinforced, Mastered. Map these outcomes across the attached units.",
+    "should_trigger": true
+  },
+  {
+    "query": "Crosswalk our onboarding modules against the twelve skills in the competency map. Which skills are never assessed?",
+    "should_trigger": true
+  },
+  {
+    "query": "is every competency in this map actually taught somewhere in the course? here's the week-by-week plan",
+    "should_trigger": true
+  },
+  {
+    "query": "Alignment matrix please: the competencies are in the YAML below and the module list is attached.",
+    "should_trigger": true
+  },
+  {
+    "query": "Design a 12-week course from these five objectives.",
+    "should_trigger": false
+  },
+  {
+    "query": "We have five objectives for onboarding and no modules yet. Give me a scope and sequence.",
+    "should_trigger": false
+  },
+  {
+    "query": "Turn this job description into a list of competencies.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a rubric for the week 6 lab report.",
+    "should_trigger": false
+  },
+  {
+    "query": "Our accreditation visit is in March. Audit the whole program for gaps and rate how serious each one is.",
+    "should_trigger": false
+  },
+  {
+    "query": "Map our product features to customer personas in a matrix.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write the lesson plan for module 3.",
+    "should_trigger": false
+  },
+  {
+    "query": "Which of these two syllabi is better written?",
+    "should_trigger": false
+  }
+]
