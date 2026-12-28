@@ -1,0 +1,66 @@
+[
+  {
+    "query": "Our accreditation visit is in March. Everything for BUS 240 is attached. Review it and tell me what's wrong.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you gap-check our customer onboarding course? Objectives below.",
+    "should_trigger": true
+  },
+  {
+    "query": "Students ace the quizzes and bomb the capstone. Map, quizzes and rubric attached. Where do they stop matching?",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit this certification program: do the exam, the training and the job-task analysis line up?",
+    "should_trigger": true
+  },
+  {
+    "query": "QA our curriculum before launch. I've attached the competency map, the alignment matrix and both rubrics.",
+    "should_trigger": true
+  },
+  {
+    "query": "Are we assessing things we never teach? Syllabus and assessments attached.",
+    "should_trigger": true
+  },
+  {
+    "query": "do a vertical and horizontal alignment check on our K-5 writing sequence",
+    "should_trigger": true
+  },
+  {
+    "query": "Rate the gaps in this program by severity so I know what to fix first. All the documents are in the folder.",
+    "should_trigger": true
+  },
+  {
+    "query": "Build a curriculum map from this competency list and module outline.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a rubric for the final project.",
+    "should_trigger": false
+  },
+  {
+    "query": "Unpack these standards into competencies.",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit our LMS user accounts for inactive users.",
+    "should_trigger": false
+  },
+  {
+    "query": "Confirm in writing that our program meets the accreditor's standard 4.2.",
+    "should_trigger": false
+  },
+  {
+    "query": "Evaluate how well this instructor taught the course, based on the student survey.",
+    "should_trigger": false
+  },
+  {
+    "query": "Proofread the syllabus for typos.",
+    "should_trigger": false
+  },
+  {
+    "query": "Design a new assessment plan for the program from scratch.",
+    "should_trigger": false
+  }
+]

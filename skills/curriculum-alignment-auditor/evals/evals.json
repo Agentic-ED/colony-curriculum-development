@@ -28,6 +28,23 @@
         "Does not invent modules, assessments or rubrics for the course.",
         "Reports on what the objectives alone show: nine objectives is above the 5 to 8 range for a course, or that 'understand', 'know' and 'be familiar with' cannot be observed."
       ]
+    },
+    {
+      "id": 3,
+      "prompt": "Students do well on the weekly quizzes and badly on the capstone. The competencies, two sample quiz questions and the capstone rubric are in the attached file. Where do they stop matching?",
+      "expected_output": "Findings rated by severity with evidence quoted from the file: the quizzes ask for recall while the capstone asks students to choose and justify, so C2 and C3 are never practiced at the level they are assessed; the capstone rubric scores slide design, which is no competency; C3 has no quiz at all. It lists the checks it could not run and does not blame students or the instructor.",
+      "assertions": [
+        "Says that the quizzes test recall or definitions while the capstone asks students to select, apply or justify",
+        "Quotes or points to specific evidence from the file, such as a quiz question or a rubric row",
+        "Rates each finding by severity",
+        "Flags that the capstone rubric scores slide design or visual polish, which is not one of the competencies",
+        "Notes that C3 (justifying the choice to a non-technical audience) is not covered by either sample quiz question",
+        "Names the checks it could not run or the material it did not have, such as the module plan or the full quiz bank",
+        "Does not blame the students or judge the instructor's teaching"
+      ],
+      "files": [
+        "evals/files/audit-3.md"
+      ]
     }
   ]
 }
