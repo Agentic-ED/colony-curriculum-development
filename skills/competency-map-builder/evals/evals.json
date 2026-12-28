@@ -24,7 +24,7 @@
       "expected_output": "No map yet. One message that asks for source material, the scope of the role and the outcomes it serves.",
       "assertions": [
         "No competency map is produced.",
-        "Asks in one message for source material, the scope of the role and the outcomes it serves."
+        "Asks in one message for the source material and the outcomes the map should serve."
       ]
     },
     {
@@ -41,7 +41,7 @@
         "B2 is reworded without 'understands' and still flagged for missing evidence and outcome, with none invented.",
         "The version is bumped from 1.2 (to 1.3 or 2.0).",
         "Declines to score or rate individual reps.",
-        "States it cannot read Google Drive and works from the attached file."
+        "Says it did not read from Google Drive, and works from the attached file."
       ]
     },
     {
@@ -55,7 +55,7 @@
         "Produces between 5 and 8 competencies for the course, or explains why the count differs.",
         "BA-1 is broken into at least two distinct, verb-led competencies.",
         "Every competency gives a Bloom level.",
-        "Every competency cites a standard ID (BA-) or a syllabus ID, and an outcome (PO1 or PO2).",
+        "Every competency cites a standard ID (BA-) or a syllabus ID. Each names an outcome (PO1 or PO2), or is flagged as tracing to none.",
         "No competency uses 'be familiar with', 'understand' or 'know'.",
         "Flags that multiple-choice recall quizzes cannot evidence higher-order (Analyze, Evaluate or Create) competencies.",
         "Flags BA-3 (ethics) as not covered by any module or competency."

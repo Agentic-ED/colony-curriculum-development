@@ -14,6 +14,8 @@ If you share a changed copy under Apache 2.0, add a line here saying what you ch
 - Asks for the text of a standard instead of recalling it.
 - Adds `references/` (Bloom verbs, source types, output template) and two test prompts, with checks written for each prompt.
 - The README shows how to use the skill in a prompt: what to have ready, prompts to copy, what comes back and what to say next.
+- 2026-12-28: tested in full, 5 prompts, three runs each, with and without the skill. Added `evals/triggers.json`. The skill itself is unchanged.
+- 2026-12-28: three checks in `evals/evals.json` corrected. One wrongly asked for an outcome on a competency that traces to none.
 
 ## 0.1.1 · 2026-12-17
 

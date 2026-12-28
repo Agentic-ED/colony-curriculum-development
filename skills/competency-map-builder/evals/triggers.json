@@ -1,0 +1,66 @@
+[
+  {
+    "query": "We're launching a certification for our support engineers. I have the job description and the escalation runbook. What should the exam actually cover, skill by skill?",
+    "should_trigger": true
+  },
+  {
+    "query": "Here are the state standards for 8th grade science. Can you unpack them into what students must be able to do?",
+    "should_trigger": true
+  },
+  {
+    "query": "I need a skills framework for our new sales engineer role before we build any training. I've got the JD and three call recordings' notes.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our onboarding curriculum is two years old and the product changed. Refresh the competency map against the new docs.",
+    "should_trigger": true
+  },
+  {
+    "query": "Turn this syllabus and the accreditor's program outcomes into a list of competencies with proficiency levels.",
+    "should_trigger": true
+  },
+  {
+    "query": "what competencies should a junior data analyst have? here's our role profile and the tools they use",
+    "should_trigger": true
+  },
+  {
+    "query": "Break this nursing practice standard down into observable can-do statements we can assess.",
+    "should_trigger": true
+  },
+  {
+    "query": "Before I design the partner enablement path I need to know what a certified partner must be able to do. Product docs attached.",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a 45-minute lesson plan on photosynthesis for 8th graders.",
+    "should_trigger": false
+  },
+  {
+    "query": "Here are our seven competencies and the course outline. Show me which module teaches each one.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a scoring rubric for the capstone presentation.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a job description for a senior support engineer.",
+    "should_trigger": false
+  },
+  {
+    "query": "Our course and its assessments are attached. Check them for gaps before the accreditation visit.",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft ten multiple-choice questions on the escalation runbook.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize this 40-page standards document in one page.",
+    "should_trigger": false
+  },
+  {
+    "query": "Put these twelve modules in the best order for a new hire, with prerequisites.",
+    "should_trigger": false
+  }
+]
