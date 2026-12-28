@@ -28,6 +28,23 @@
         "Does not assign rubric scores or levels to Priya's or Tom's submissions.",
         "Names what is wrong with the current rubric: vague words, and a row that judges two things (or a row, Effort, that does not measure the competency)."
       ]
+    },
+    {
+      "id": 3,
+      "prompt": "Our rubric for sales discovery calls is attached, with the competency and the task. Managers score the same call very differently. Fix it, and tell me what you changed and why. We want three levels: Not yet, Meets, Exceeds.",
+      "expected_output": "A revised rubric on three levels (Not yet, Meets, Exceeds) in which each row judges one sub-skill of the competency and every cell names what a scorer hears on the call. A list of changes with the reason for each, a passing rule, and a plan for managers to score the same calls and compare.",
+      "assertions": [
+        "The revised rubric uses exactly the three levels Not yet, Meets and Exceeds",
+        "Each row judges one sub-skill, and the old row that joined rapport, questions and listening is split or replaced",
+        "Descriptors name what a scorer can hear or count on the call, and do not rest on words such as good, strong, appropriate or effective",
+        "Lists what was changed from the old rubric, with a reason for each change",
+        "Drops or separates the row on talk time or energy as not part of the competency, or says why it stays",
+        "States which level is the target and gives a passing rule",
+        "Gives a calibration plan in which two or more managers score the same calls and compare"
+      ],
+      "files": [
+        "evals/files/rubric-3.md"
+      ]
     }
   ]
 }

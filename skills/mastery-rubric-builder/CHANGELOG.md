@@ -7,3 +7,4 @@ If you share a changed copy under Apache 2.0, add a line here saying what you ch
 
 - First version, built in The Colony.
 - Tested with two prompts, with and without the skill. The README shows how to use it in a prompt.
+- 2026-12-28: tested in full, 3 prompts, three runs each, with and without the skill. Added `evals/triggers.json` and a third test prompt. The skill itself is unchanged.

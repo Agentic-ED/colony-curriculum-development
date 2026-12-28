@@ -1,0 +1,66 @@
+[
+  {
+    "query": "Write a rubric for the capstone memo. The competency is: assess whether a test result supports a business claim.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our rubric for the nursing skills check-off is attached. Two instructors never agree on a score. Can you fix it?",
+    "should_trigger": true
+  },
+  {
+    "query": "I need scoring criteria with clear levels for a recorded sales discovery call.",
+    "should_trigger": true
+  },
+  {
+    "query": "Here are the mastery points from our curriculum map. Write an analytic rubric for each.",
+    "should_trigger": true
+  },
+  {
+    "query": "Make me a 4-level rubric for the final presentation, tied to these three competencies.",
+    "should_trigger": true
+  },
+  {
+    "query": "This rubric says things like 'demonstrates good understanding'. Rewrite the descriptors so they're observable.",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I score a lab practical fairly? competency and task below, need a rubric two TAs can use",
+    "should_trigger": true
+  },
+  {
+    "query": "Build performance-level descriptors for our certification's hands-on task.",
+    "should_trigger": true
+  },
+  {
+    "query": "Grade these three student essays with the attached rubric.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write ten multiple-choice questions for the unit test.",
+    "should_trigger": false
+  },
+  {
+    "query": "Turn this job description into competencies with proficiency levels.",
+    "should_trigger": false
+  },
+  {
+    "query": "Show me where each competency is introduced, developed and mastered across the modules.",
+    "should_trigger": false
+  },
+  {
+    "query": "Check our course for alignment gaps between objectives, assessments and rubrics.",
+    "should_trigger": false
+  },
+  {
+    "query": "Give this employee a performance rating based on my notes.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a checklist for setting up the lab before class.",
+    "should_trigger": false
+  },
+  {
+    "query": "What's the difference between a holistic and an analytic rubric?",
+    "should_trigger": false
+  }
+]
