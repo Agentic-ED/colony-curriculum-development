@@ -28,3 +28,4 @@ If you share a changed copy under Apache 2.0, add a line here saying what you ch
 ## 0.1.0 · 2026-12-05
 
 - First version, built in The Colony.
+- 2026-12-28: `evals/triggers.json` rewritten so each request carries its material, and run live. The skill itself is unchanged.

@@ -84,7 +84,7 @@ Copy this folder into your assistant's skills directory.
 
 ## Tested
 
-Tested on 28 December 2026 with Claude Sonnet: 54 of 54 checks passed with the skill, 46 of 54 without it. 3 prompts, 3 runs each, marked by a separate grader that did not know which answers had the skill. Picked up on 8 of 8 requests it should be, and on 0 of 8 it should not. That last check was a stand-in: an assistant chose among seven skill descriptions, three times. It was not run with the skill installed. One assistant only. The prompts and checks are in `evals/`.
+Tested on 28 December 2026 with Claude Sonnet: 54 of 54 checks passed with the skill, 46 of 54 without it. 3 prompts, 3 runs each, marked by a separate grader that did not know which answers had the skill. Picked up on 7 of 8 requests it should be, and on 1 of 8 it should not. That check was run live on 28 December 2026: each request 3 times, with its sample file in the folder and the four Colony skills installed. A request counts when 2 of 3 runs agree. One assistant only. The prompts and checks are in `evals/`.
 
 ## License
 
