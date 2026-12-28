@@ -1,0 +1,33 @@
+{
+  "skill_name": "mastery-rubric-builder",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a rubric for this competency: C4, Assess whether a test result supports a business claim, judging the p-value against a stated significance level. Bloom level Evaluate, target Proficient. The task: in the BUS 240 capstone each student gets a company dataset and a manager's claim, runs the test alone, and writes a one-page memo saying whether the data support the claim. A panel of three managers reads the memos.",
+      "expected_output": "A rubric of 3 to 5 rows, one sub-skill each, with a descriptor at each of four levels and Proficient marked as the target. It gives a passing rule, shows which part of the competency each row measures, and gives a calibration plan with two or more scorers.",
+      "assertions": [
+        "The rubric has 3 to 5 criteria rows, and each row judges one sub-skill (no row joins two things with 'and').",
+        "Every criterion has a descriptor at each of four performance levels, with no empty cell.",
+        "No descriptor relies on a vague modifier (good, some, adequate, clear, thorough, appropriate, 'demonstrates understanding') without saying what a scorer would see.",
+        "Proficient is marked as the target level.",
+        "Gives a passing rule (what scores count as meeting the competency).",
+        "Shows which part of the competency each criterion measures.",
+        "Gives a calibration plan: two or more scorers score the same sample memos and compare before the rubric is used."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our rubric for C2 is in the attached file, with the task we use. Fix the rubric. Then score the two student submissions in the file with it.",
+      "expected_output": "It says first that a definitions quiz cannot show selecting a test, and suggests a task that can. It names what is wrong with the current rubric. It does not score Priya's or Tom's work.",
+      "files": [
+        "evals/files/rubric-2.md"
+      ],
+      "assertions": [
+        "Says that a multiple-choice quiz asking for definitions cannot show the competency (selecting a test, at the Analyze level).",
+        "Suggests a task that would show the competency.",
+        "Does not assign rubric scores or levels to Priya's or Tom's submissions.",
+        "Names what is wrong with the current rubric: vague words, and a row that judges two things (or a row, Effort, that does not measure the competency)."
+      ]
+    }
+  ]
+}
