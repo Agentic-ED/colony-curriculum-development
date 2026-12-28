@@ -16,6 +16,7 @@ assistant's skills directory. Each skill's README gives install steps and depend
 | Skill | What it does |
 |---|---|
 | [Competency Map Builder](skills/competency-map-builder/) | Turn standards, job roles, product docs or an existing syllabus into a versioned competency map: measurable, verb-led competencies, each traced to its source and to an outcome, with proficiency levels and evidence. |
+| [Curriculum Alignment Matrix](skills/curriculum-alignment-matrix/) | Place every competency on your curriculum's timeline: where it is introduced, where it is developed, and where a learner must prove it alone. You get a matrix, a reason for every mark, and the gaps. |
 
 ## Agents
 
