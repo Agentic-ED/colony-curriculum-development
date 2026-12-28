@@ -1,50 +1,83 @@
 [
   {
     "query": "Our accreditation visit is in March. Everything for BUS 240 is attached. Review it and tell me what's wrong.",
-    "should_trigger": true
+    "should_trigger": true,
+    "files": [
+      "evals/files/audit-1.md"
+    ]
   },
   {
-    "query": "Can you gap-check our customer onboarding course? Objectives below.",
-    "should_trigger": true
+    "query": "Can you gap-check our data literacy course? What we have is attached.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/audit-3.md"
+    ]
   },
   {
-    "query": "Students ace the quizzes and bomb the capstone. Map, quizzes and rubric attached. Where do they stop matching?",
-    "should_trigger": true
+    "query": "Students ace the quizzes and bomb the capstone. Competencies, quiz samples and the rest are attached. Where do they stop matching?",
+    "should_trigger": true,
+    "files": [
+      "evals/files/audit-3.md"
+    ]
   },
   {
-    "query": "Audit this certification program: do the exam, the training and the job-task analysis line up?",
-    "should_trigger": true
+    "query": "Audit the attached course: do the standards it claims, what it teaches and what it assesses line up?",
+    "should_trigger": true,
+    "files": [
+      "evals/files/audit-1.md"
+    ]
   },
   {
-    "query": "QA our curriculum before launch. I've attached the competency map, the alignment matrix and both rubrics.",
-    "should_trigger": true
+    "query": "QA our curriculum before launch. I've attached what we have.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/audit-3.md"
+    ]
   },
   {
-    "query": "Are we assessing things we never teach? Syllabus and assessments attached.",
-    "should_trigger": true
+    "query": "Are we assessing things we never teach? Everything is in the attached file.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/audit-1.md"
+    ]
   },
   {
-    "query": "do a vertical and horizontal alignment check on our K-5 writing sequence",
-    "should_trigger": true
+    "query": "do an alignment check on the attached course",
+    "should_trigger": true,
+    "files": [
+      "evals/files/audit-3.md"
+    ]
   },
   {
-    "query": "Rate the gaps in this program by severity so I know what to fix first. All the documents are in the folder.",
-    "should_trigger": true
+    "query": "Rate the gaps in this course by severity so I know what to fix first. The documents are attached.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/audit-1.md"
+    ]
   },
   {
-    "query": "Build a curriculum map from this competency list and module outline.",
-    "should_trigger": false
+    "query": "Redo the alignment matrix in the attached file as a clean table, one row for each competency.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/audit-1.md"
+    ]
   },
   {
-    "query": "Write a rubric for the final project.",
-    "should_trigger": false
+    "query": "Write a rubric for competency C3 in the attached file.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/audit-3.md"
+    ]
   },
   {
-    "query": "Unpack these standards into competencies.",
-    "should_trigger": false
+    "query": "Unpack the three standards in the attached file into competencies.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/audit-1.md"
+    ]
   },
   {
-    "query": "Audit our LMS user accounts for inactive users.",
+    "query": "Audit our LMS user accounts for inactive users. I'll export the list if you tell me which columns you need.",
     "should_trigger": false
   },
   {
@@ -52,15 +85,21 @@
     "should_trigger": false
   },
   {
-    "query": "Evaluate how well this instructor taught the course, based on the student survey.",
+    "query": "Evaluate how well this instructor taught the course, based on the student survey: 'Clear lectures 4.1 of 5, feedback speed 2.8 of 5, 31 responses.'",
     "should_trigger": false
   },
   {
-    "query": "Proofread the syllabus for typos.",
-    "should_trigger": false
+    "query": "Proofread the attached file for typos.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/audit-3.md"
+    ]
   },
   {
-    "query": "Design a new assessment plan for the program from scratch.",
-    "should_trigger": false
+    "query": "Design a new assessment plan for the competencies in the attached file from scratch.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/audit-3.md"
+    ]
   }
 ]

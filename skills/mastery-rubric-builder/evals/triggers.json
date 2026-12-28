@@ -4,55 +4,76 @@
     "should_trigger": true
   },
   {
-    "query": "Our rubric for the nursing skills check-off is attached. Two instructors never agree on a score. Can you fix it?",
+    "query": "Our rubric for the discovery call is attached. Two managers never agree on a score. Can you fix it?",
+    "should_trigger": true,
+    "files": [
+      "evals/files/rubric-3.md"
+    ]
+  },
+  {
+    "query": "I need scoring criteria with clear levels for a recorded sales discovery call. The competency and the task are in the attached file.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/rubric-3.md"
+    ]
+  },
+  {
+    "query": "The attached file has a competency and the task we use to assess it. Write an analytic rubric for it.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/rubric-2.md"
+    ]
+  },
+  {
+    "query": "Make me a 4-level rubric for the final presentation, tied to these three competencies: C1 Choose a chart that fits the question. C2 Explain a result in plain words. C3 State the limits of the data.",
     "should_trigger": true
   },
   {
-    "query": "I need scoring criteria with clear levels for a recorded sales discovery call.",
+    "query": "The attached rubric says things like 'good understanding'. Rewrite the descriptors so they're observable.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/rubric-2.md"
+    ]
+  },
+  {
+    "query": "how do I score a lab practical fairly? competency: 'Prepare a 1 in 10 serial dilution within 5 percent of target.' task: students do it at the bench while a TA watches. need a rubric two TAs can use",
     "should_trigger": true
   },
   {
-    "query": "Here are the mastery points from our curriculum map. Write an analytic rubric for each.",
-    "should_trigger": true
+    "query": "Build performance-level descriptors for the task in the attached file.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/rubric-3.md"
+    ]
   },
   {
-    "query": "Make me a 4-level rubric for the final presentation, tied to these three competencies.",
-    "should_trigger": true
+    "query": "Score this call with the attached rubric: 'The rep opened with small talk, asked two questions about budget, and booked a demo.'",
+    "should_trigger": false,
+    "files": [
+      "evals/files/rubric-3.md"
+    ]
   },
   {
-    "query": "This rubric says things like 'demonstrates good understanding'. Rewrite the descriptors so they're observable.",
-    "should_trigger": true
-  },
-  {
-    "query": "how do I score a lab practical fairly? competency and task below, need a rubric two TAs can use",
-    "should_trigger": true
-  },
-  {
-    "query": "Build performance-level descriptors for our certification's hands-on task.",
-    "should_trigger": true
-  },
-  {
-    "query": "Grade these three student essays with the attached rubric.",
+    "query": "Write ten multiple-choice questions on choosing between a t-test and a chi-square test.",
     "should_trigger": false
   },
   {
-    "query": "Write ten multiple-choice questions for the unit test.",
+    "query": "Turn this job description into competencies with proficiency levels: 'Tier 2 support agent. Reproduces customer problems, reads logs, fixes failed invoice runs, escalates with a completed form.'",
     "should_trigger": false
   },
   {
-    "query": "Turn this job description into competencies with proficiency levels.",
+    "query": "Show me where competency C2 in the attached file would be introduced, developed and mastered across a 12-week term.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/rubric-2.md"
+    ]
+  },
+  {
+    "query": "Our course has objectives, weekly sessions and two exams. Check it for alignment gaps. Here is the outline: week 1 charts, week 2 averages, week 3 exam on definitions. Objective: choose a chart that fits a question.",
     "should_trigger": false
   },
   {
-    "query": "Show me where each competency is introduced, developed and mastered across the modules.",
-    "should_trigger": false
-  },
-  {
-    "query": "Check our course for alignment gaps between objectives, assessments and rubrics.",
-    "should_trigger": false
-  },
-  {
-    "query": "Give this employee a performance rating based on my notes.",
+    "query": "Give this employee a performance rating based on my notes: 'Missed two deadlines, strong with customers, mentors a new hire.'",
     "should_trigger": false
   },
   {

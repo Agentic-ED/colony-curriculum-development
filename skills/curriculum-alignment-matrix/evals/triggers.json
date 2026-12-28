@@ -1,66 +1,108 @@
 [
   {
-    "query": "Here are our seven competencies and the course outline. Show me which module teaches each one and where it's assessed.",
-    "should_trigger": true
+    "query": "The attached file has our competencies and the course outline. Show me which week teaches each one and where it's assessed.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/matrix-1.md"
+    ]
   },
   {
-    "query": "I need a curriculum map for the accreditor. The program outcomes and all six course syllabi are attached.",
-    "should_trigger": true
+    "query": "I need a curriculum map for the accreditor. The competency map and the syllabus are attached.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/matrix-1.md"
+    ]
   },
   {
-    "query": "Can you build an I-D-M matrix for BUS 240 from this competency map and syllabus?",
-    "should_trigger": true
+    "query": "Can you build an I-D-M matrix for BUS 240 from the attached competency map and syllabus?",
+    "should_trigger": true,
+    "files": [
+      "evals/files/matrix-1.md"
+    ]
   },
   {
-    "query": "Where does each of these objectives get introduced, practiced and proven across our 5-week bootcamp? Outline attached.",
-    "should_trigger": true
+    "query": "Where does each of these objectives get introduced, practiced and proven across our new-manager program? Outline attached.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/matrix-3.md"
+    ]
   },
   {
-    "query": "We use Introduced, Reinforced, Mastered. Map these outcomes across the attached units.",
-    "should_trigger": true
+    "query": "We use Introduced, Reinforced, Mastered. Map the objectives across the attached sessions.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/matrix-3.md"
+    ]
   },
   {
-    "query": "Crosswalk our onboarding modules against the twelve skills in the competency map. Which skills are never assessed?",
-    "should_trigger": true
+    "query": "Crosswalk the sessions against the four objectives in the attached file. Which objectives are never assessed?",
+    "should_trigger": true,
+    "files": [
+      "evals/files/matrix-3.md"
+    ]
   },
   {
-    "query": "is every competency in this map actually taught somewhere in the course? here's the week-by-week plan",
-    "should_trigger": true
+    "query": "is every competency in this map actually taught somewhere in the course? the map and the week-by-week plan are attached",
+    "should_trigger": true,
+    "files": [
+      "evals/files/matrix-1.md"
+    ]
   },
   {
-    "query": "Alignment matrix please: the competencies are in the YAML below and the module list is attached.",
-    "should_trigger": true
+    "query": "Alignment matrix please. The competencies are in the YAML in the attached file, with the syllabus under it.",
+    "should_trigger": true,
+    "files": [
+      "evals/files/matrix-1.md"
+    ]
   },
   {
-    "query": "Design a 12-week course from these five objectives.",
+    "query": "Design a 12-week course from the four objectives in the attached file. Ignore the sessions we have.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/matrix-3.md"
+    ]
+  },
+  {
+    "query": "Give me a new scope and sequence for the objectives in the attached file. We are throwing out the current sessions.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/matrix-3.md"
+    ]
+  },
+  {
+    "query": "Turn this job description into a list of competencies: 'Tier 2 support agent. Reproduces customer problems, reads logs, fixes failed invoice runs, escalates with a completed form.'",
     "should_trigger": false
   },
   {
-    "query": "We have five objectives for onboarding and no modules yet. Give me a scope and sequence.",
+    "query": "Write a rubric for competency C2 in the attached map.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/matrix-1.md"
+    ]
+  },
+  {
+    "query": "Our accreditation visit is in March. Audit the attached course for gaps and rate how serious each one is.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/matrix-1.md"
+    ]
+  },
+  {
+    "query": "Map our product features to customer personas in a matrix. Features: invoicing, tax setup, payment sync. Personas: finance lead, operations manager.",
     "should_trigger": false
   },
   {
-    "query": "Turn this job description into a list of competencies.",
-    "should_trigger": false
+    "query": "Write the lesson plan for session 2 in the attached program.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/matrix-3.md"
+    ]
   },
   {
-    "query": "Write a rubric for the week 6 lab report.",
-    "should_trigger": false
-  },
-  {
-    "query": "Our accreditation visit is in March. Audit the whole program for gaps and rate how serious each one is.",
-    "should_trigger": false
-  },
-  {
-    "query": "Map our product features to customer personas in a matrix.",
-    "should_trigger": false
-  },
-  {
-    "query": "Write the lesson plan for module 3.",
-    "should_trigger": false
-  },
-  {
-    "query": "Which of these two syllabi is better written?",
-    "should_trigger": false
+    "query": "Proofread the attached file for typos.",
+    "should_trigger": false,
+    "files": [
+      "evals/files/matrix-1.md"
+    ]
   }
 ]
