@@ -49,7 +49,7 @@ Change the parts in square brackets.
 
 **If your assistant does not pick the skill up**, name it:
 
-> Use the competency-map-builder skill. [Then your request.]
+> Use the colony-competency-map-builder skill. [Then your request.]
 
 ### What you get back
 
@@ -92,9 +92,9 @@ Do not paste personal or confidential employee data.
 A map does not put modules in order or say how mastery is scored. In backward design those steps follow,
 and The Colony has a skill for each. Each one reads the YAML block at the end of your map.
 
-1. **curriculum-alignment-matrix**: places each competency across your modules as introduced, developed or mastered.
-2. **mastery-rubric-builder**: writes a scoring rubric for each mastery point.
-3. **curriculum-alignment-auditor**: checks the map, the matrix and the rubrics for gaps.
+1. **colony-curriculum-alignment-matrix**: places each competency across your modules as introduced, developed or mastered.
+2. **colony-mastery-rubric-builder**: writes a scoring rubric for each mastery point.
+3. **colony-curriculum-alignment-auditor**: checks the map, the matrix and the rubrics for gaps.
 
 ## Video
 

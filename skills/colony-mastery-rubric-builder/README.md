@@ -35,7 +35,7 @@ Change the parts in square brackets.
 
 **If your assistant does not pick the skill up**, name it:
 
-> Use the mastery-rubric-builder skill. [Then your request.]
+> Use the colony-mastery-rubric-builder skill. [Then your request.]
 
 ### What you get back
 

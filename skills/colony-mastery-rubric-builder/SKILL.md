@@ -1,5 +1,5 @@
 ---
-name: mastery-rubric-builder
+name: colony-mastery-rubric-builder
 description: "Write analytic scoring rubrics for competencies: criteria rows tied to the competency's sub-skills, four performance levels with observable descriptors, a target level, and a calibration plan for scorers. Use when someone needs a rubric for a capstone, performance task, lab, certification exam task, observation checklist or work sample, wants to score mastery points from a curriculum map, or asks to fix a rubric that uses vague words like 'good' or 'some'."
 license: MIT
 metadata:

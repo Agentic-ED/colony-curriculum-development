@@ -1,5 +1,5 @@
 ---
-name: competency-map-builder
+name: colony-competency-map-builder
 description: "Turn standards, job roles, product docs or an existing syllabus into a versioned competency map: measurable, verb-led competencies, each traced to its source standard and to an outcome, with proficiency levels and evidence. Use when starting or refreshing a curriculum, a certification, a customer or partner education program, or an enablement path; when someone asks to unpack or deconstruct a standards framework (NICE, ABET, Common Core, NGSS, a vendor exam blueprint) into competencies; or when they ask what learners or employees must be able to do."
 license: MIT
 compatibility: "Can use these MCP connectors: Google Drive, SharePoint."
