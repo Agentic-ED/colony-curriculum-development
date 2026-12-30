@@ -1,5 +1,5 @@
 ---
-name: curriculum-alignment-matrix
+name: colony-curriculum-alignment-matrix
 description: "Map each competency across a course's or program's modules as Introduced, Developed or Mastered (I-D-M), so every competency is scaffolded toward a mastery point. Use when someone has a competency map or learning objectives and a module list, syllabus or program of study and asks for a curriculum map, alignment matrix, I-D-M or I-R-M matrix, or where each skill is taught and assessed. It maps modules that exist; it does not design a scope and sequence from objectives alone."
 license: MIT
 metadata:

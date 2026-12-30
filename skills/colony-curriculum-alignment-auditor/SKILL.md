@@ -1,5 +1,5 @@
 ---
-name: curriculum-alignment-auditor
+name: colony-curriculum-alignment-auditor
 description: "Audit a curriculum's health: vertical alignment (does every competency progress from Introduced to Developed to Mastered) and horizontal alignment (does each assessment and rubric measure the exact verb and level of its competency), plus coverage of standards and outcomes. Use when someone asks to review, audit or gap-check a curriculum map, course, program, certification or enablement path, prepare for accreditation, or find why assessments don't match objectives, even if they don't say 'alignment'."
 license: MIT
 metadata:

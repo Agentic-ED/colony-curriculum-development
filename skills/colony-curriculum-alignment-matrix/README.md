@@ -34,7 +34,7 @@ Change the parts in square brackets.
 
 **If your assistant does not pick the skill up**, name it:
 
-> Use the curriculum-alignment-matrix skill. [Then your request.]
+> Use the colony-curriculum-alignment-matrix skill. [Then your request.]
 
 ### What you get back
 
