@@ -8,6 +8,7 @@ metadata:
   stage: evaluate
   risk: R1 # Reads; blast radius: only you
   version: "0.1.0"
+  icon: "magnifier"
 ---
 
 # Curriculum Alignment Auditor
