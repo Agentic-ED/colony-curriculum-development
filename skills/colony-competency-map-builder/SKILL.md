@@ -9,6 +9,7 @@ metadata:
   stage: analyze
   risk: R1 # Reads; blast radius: only you
   version: "0.2.0"
+  icon: "map"
 ---
 
 # Competency Map Builder

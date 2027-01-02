@@ -8,6 +8,7 @@ metadata:
   stage: design
   risk: R1 # Reads; blast radius: only you
   version: "0.1.0"
+  icon: "compass"
 ---
 
 # Curriculum Alignment Matrix
